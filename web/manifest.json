@@ -1,0 +1,17 @@
+{
+  "name": "PQA Medical App",
+  "short_name": "PQA Medical",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6FBFF",
+  "theme_color": "#4AA3FF",
+  "description": "Port Qasim Authority retired employee medical reference app.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
